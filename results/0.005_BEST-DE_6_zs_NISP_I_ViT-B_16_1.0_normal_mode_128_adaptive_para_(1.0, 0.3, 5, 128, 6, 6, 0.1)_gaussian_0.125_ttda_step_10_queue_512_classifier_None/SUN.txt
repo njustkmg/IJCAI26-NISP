@@ -1,0 +1,61 @@
+N_C1: 6
+N_C2: 6
+anlysis_mode: normal_mode
+class_num: 1000
+data:
+  OOD_ratio: 1.0
+  OOD_set: SUN
+  test_set: I
+  workers: 4
+describe: BEST-DE
+device: !!python/object/apply:torch.device
+- cuda
+- 0
+gpu: 0
+hidn: 128
+inference:
+  batch_size: 128
+  gaussian_rate: 0.125
+  inject_noise_type: gaussian
+  queue_length: 512
+  threshold_type: adaptive
+  top: 1.0
+  ttda_queue_length: 64
+  update_classifier: None
+  using_ttda_step: 10
+lcn: 5
+logs:
+  conf_path: data_analysis/conf_pkl
+  experiment_group: 20260102_main_results
+  experiment_id: 0.005_BEST-DE_6_zs_NISP_I_ViT-B_16_1.0_normal_mode_128_adaptive_para_(1.0,
+    0.3, 5, 128, 6, 6, 0.1)_gaussian_0.125_ttda_step_10_queue_512_classifier_None
+  grads_path: data_analysis/grads_pkl
+  path: results/
+  project: zeroshot_noisyTTDA
+  visualization: data_analysis/score
+method: zs_NISP
+model:
+  arch: ViT-B/16
+  ctx_init: a_photo_of_a
+  n_ctx: 4
+  resolution: 224
+optim:
+  beta1: 0.9
+  classifier_lr: 0.005
+  lr: 0.005
+  optimizer: Adam
+  weight_decay: 0
+print_freq: 200
+seed: 0
+topk: 0.1
+training:
+  gaussian_sampling: false
+  save_ckpt: true
+update_batch: 530
+w_id: 1.0
+w_ood: 0.3
+
+ACC_S: 61.48	ACC_N: 90.49	ACC_H: 73.22	AUROC: 95.37	AUPR: 98.71	FPR95: 14.04	Time: 906.44	id_err: 4098.00	ood_err: 951.00	
+
+
+
