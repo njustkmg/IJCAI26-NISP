@@ -8,6 +8,10 @@
 -->
 <h1 align="center"> Open-Set Test-Time Adaptation in VLMs via Noise‑Immune Self‑Purification </h1>
 
+## Declaration
+
+[Correction to an author name in the references (PDF)](./Declaration.pdf)
+
 ## Setup
 ### Dependencies
 ```bash
